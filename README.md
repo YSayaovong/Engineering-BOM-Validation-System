@@ -153,3 +153,7 @@ Additional functionality could include multi-level BOM hierarchy comparison, bas
 ## Related projects
 
 [Engineering Change & Revision Tracker](https://github.com/YSayaovong/Engineering-Change-Revision-Tracker) · [Creo CAD Configuration Validation Toolkit](https://github.com/YSayaovong/Creo-CAD-Application-Support-Toolkit)
+
+## SQL practice lab
+
+[SQLite reconciliation queries](labs/reconcile.sql) demonstrate grouping, duplicate detection, anti-joins and revision/quantity comparison on synthetic records. Run `sqlite3 :memory: < labs/reconcile.sql` and compare with the expected results in the script. Independent AI-assisted exercise; execution verification pending.
